@@ -36,3 +36,4 @@ An updated list of best Generative AI startups being built in India. Includes st
 | [AI Camp](https://aicamp.so/)            | AI Tool              | Bootstrapped  | Collaborative AI tools for teams and enterprises.                             |
 | [VedVaani](https://vedvaani.in/)         | AI Astro             | Bootstrapped  | AI Astrology and Spiritual Guide.                                             |
 
+| [Vedika](https://vedika.io)          | AI Astrology API     | Bootstrapped  | AI-powered Vedic astrology API with 108+ endpoints, 22 languages.             |
